@@ -1,0 +1,2 @@
+- [Untitled prompt | Google AI Studio](https://aistudio.google.com/app/prompts/new_chat)
+- [Chat Playground - OpenAI API](https://platform.openai.com/playground/chat?models=gpt-3.5-turbo-16k)
